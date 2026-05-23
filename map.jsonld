@@ -2,9 +2,9 @@
   "@context": "https://line2.biz/context.jsonld",
   "@type": "DataCatalog",
   "name": "RS_973: Global Ecosystem Map",
-  "identifier": "https://line2.biz/map.json",
+  "identifier": "https://line2.biz/map.jsonld",
   "description": "High-level navigation for the RS_973 multimodal ecosystem. Links code repositories to live data nodes.",
-  "mainEntityOfPage": "https://line2.biz/rs_973.json",
+  "mainEntityOfPage": "https://line2.biz/rs_973.jsonld",
   "creator": {
     "@id": "https://github.com/yarosh9",
     "name": "Igor Yaroshenko | yarosh9"
@@ -13,7 +13,7 @@
     {
       "@type": "Dataset",
       "name": "SARZHYN YAR Layer",
-      "url": "https://line2.biz/sarzhyn_yar/manifest.json",
+      "url": "https://line2.biz/sarzhyn_yar/manifest.jsonld",
       "repo": "https://github.com/yarosh9/SARZHYN_YAR/",
       "wiki": "https://github.com/yarosh9/SARZHYN_YAR/wiki",
       "gallery": "https://yarosh9.github.io/SARZHYN_YAR/index.html"
@@ -21,7 +21,7 @@
     {
       "@type": "Dataset",
       "name": "NON-ANTHROPOMORPHIC Layer",
-      "url": "https://line2.biz/non_anthropomorphic/manifest.json",
+      "url": "https://line2.biz/non_anthropomorphic/manifest.jsonld",
       "repo": "https://github.com/yarosh9/NON-ANTHROPOMORPHIC/",
       "wiki": "https://github.com/yarosh9/NON-ANTHROPOMORPHIC/wiki",
       "gallery": "https://yarosh9.github.io/NON-ANTHROPOMORPHIC/index.html"
@@ -30,7 +30,7 @@
     {
       "@type": "Dataset",
       "name": "CRYPTOPHASIA Layer",
-      "url": "https://line2.biz/cryptophasia/manifest.json",
+      "url": "https://line2.biz/cryptophasia/manifest.jsonld",
       "repo": "https://github.com/yarosh9/CRYPTOPHASIA/",
       "wiki": "https://github.com/yarosh9/CRYPTOPHASIA/wiki",
       "gallery": "https://yarosh9.github.io/CRYPTOPHASIA/index.html"
@@ -44,7 +44,7 @@
   "potentialAction": {
     "@type": "SearchAction",
     "name": "Global_Search",
-    "target": "https://line2.biz/rs_973.json",
+    "target": "https://line2.biz/rs_973.jsonld",
     "description": "Cross-reference data between all active nodes of the ecosystem."
   }
 }

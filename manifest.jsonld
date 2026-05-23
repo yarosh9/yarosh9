@@ -28,22 +28,22 @@
     {
       "@type": "CreativeWork",
       "name": "META ART CONCEPTS",
-      "url": "https://line2.biz/manifest.json"
+      "url": "https://line2.biz/manifest.jsonld"
     },
     {
       "@type": "CreativeWork",
       "name": "SARZHYN YAR",
-      "url": "https://line2.biz/sarzhyn_yar/manifest.json"
+      "url": "https://line2.biz/sarzhyn_yar/manifest.jsonld"
     },
     {
       "@type": "CreativeWork",
       "name": "CRYPTOPHASIA",
-      "url": "https://line2.biz/cryptophasia/manifest.json"
+      "url": "https://line2.biz/cryptophasia/manifest.jsonld"
     },
     {
       "@type": "CreativeWork",
       "name": "NON-ANTHROPOMORPHIC",
-      "url": "https://line2.biz/non_anthropomorphic/manifest.json"
+      "url": "https://line2.biz/non_anthropomorphic/manifest.jsonld"
     }
   ],
   "about": [
