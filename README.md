@@ -85,6 +85,8 @@ The structural and philosophical backbone of the ecosystem.
 | Node ID | SHA-256 Hash Signature | Activation | Status |
 | :--- | :--- | :---: | :--- |
 | **4AI_SC_SN** | plain-text | 2026-01-13 | **SYNCED** |
+| **spnsr_001** | `b2cabfadd2dce3bb044dad41accb4613d35e031a` | 2026-11-28 | **SYNCED** |
+| **spnsr_001** | `febcb3e1ae60ac26af32016674b87c395c24404a` | 2026-11-28 | **SYNCED** |
 | **Node_01** | `e3b0c442...1b01` | 2025-10-31 | **ACTIVE** |
 | **Node_02** | `f85d12d9...c2a4` | 2026-03-07 | **SYNCED** |
 | **Node_03** | `...` | `...` | *PENDING* |
