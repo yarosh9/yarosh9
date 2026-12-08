@@ -87,6 +87,7 @@ The structural and philosophical backbone of the ecosystem.
 | **4AI_SC_SN** | plain-text | 2026-01-13 | **SYNCED** |
 | **spnsr_001** | [b2cabfad...031a](https://github.com/yarosh9/CRYPTOPHASIA/commit/b2cabfadd2dce3bb044dad41accb4613d35e031a) | 2026-11-28 | **SYNCED** |
 | **spnsr_002** | [febcb3e1...404a](https://github.com/yarosh9/CRYPTOPHASIA/commit/febcb3e1ae60ac26af32016674b87c395c24404a) | 2026-11-28 | **SYNCED** |
+| **spnsr_003** | [8e78cb14...2f43](https://github.com/yarosh9/CRYPTOPHASIA/commit/8e78cb14b21b99f891a397980dbc8eb2d67b2f43) | 2026-11-28 | **SYNCED** |
 | **Node_01** | `e3b0c442...1b01` | 2025-10-31 | **ACTIVE** |
 | **Node_02** | `f85d12d9...c2a4` | 2026-03-07 | **SYNCED** |
 | **Node_03** | `...` | `...` | *PENDING* |
